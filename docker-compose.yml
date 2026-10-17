@@ -1,0 +1,7 @@
+services:
+  pvqc-app:
+    build: .
+    container_name: pvqc-app
+    restart: unless-stopped
+    ports:
+      - "8090:80"
